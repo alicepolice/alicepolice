@@ -8,7 +8,7 @@
 
 - **node1、node2**（两台配置相同）：R9 9950X，RTX 5090 32GB + RTX 4090 48GB，96GB 内存，2TB 固态
 - **node3**：EPYC 7B13 64 核，CMP 50HX 10GB，128GB 内存，2TB 固态
-- **私人电脑**：i7-14700KF，RTX 3060 12GB + RTX 2060 12GB，96GB 内存，2TB 固态，另有一张 RTX 4080 SUPER 32GB 还没插上
+- **私人电脑**：i7-14700KF，RTX 3060 12GB + RTX 2060 12GB + RTX 4080S 32GB，96GB 内存，2TB 固态
 
 <!--START_SECTION:waka-->
 📊 **This Week I Spent My Time On** 
