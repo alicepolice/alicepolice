@@ -2,7 +2,7 @@
 
 目前在研究独立游戏开发，想做一款 PS1 风格的低多边形 3D 恐怖游戏。平时也在自己的机器上折腾各种开源 AI 模型，试着用它们来做游戏里的模型、贴图、音效和像素素材。
 
-💬 微信：`xiaoneng1024` · 🎵 [网易云音乐](https://y.music.163.com/m/user?id=2061101920) · 🎬 [豆瓣](https://www.douban.com/people/234493346)
+💬 微信：`xiaoneng1024` · 🐧 QQ：`1727235919` · 🎵 [网易云音乐](https://y.music.163.com/m/user?id=2061101920) · 🎬 [豆瓣](https://www.douban.com/people/234493346)
 
 #### 💻 我的设备
 
