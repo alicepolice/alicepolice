@@ -1,3 +1,13 @@
+#### 💻 我的设备
+
+- **node1、node2**（两台配置相同）：R9 9950X，RTX 5090 32GB + RTX 4090 48GB，96GB 内存，2TB 固态
+- **node3**：EPYC 7B13 64 核，CMP 50HX 10GB，128GB 内存，2TB 固态
+- **私人电脑**：i7-14700KF，RTX 3060 12GB + RTX 2060 12GB，96GB 内存，2TB 固态，另有一张 RTX 4080 SUPER 32GB 还没插上
+
+#### 🎮 关于我
+
+目前在研究独立游戏开发，想做一款 PS1 风格的低多边形 3D 恐怖游戏。平时也在自己的机器上折腾各种开源 AI 模型，试着用它们来做游戏里的模型、贴图、音效和像素素材。
+
 <!--START_SECTION:waka-->
 📊 **This Week I Spent My Time On** 
 
@@ -57,33 +67,6 @@ Vscode                   7 lines             ░░░░░░░░░░░�
 
 
 <!--END_SECTION:waka-->
-
-
-#### 💻 Personal Experimental Workstation
-
-```scss
-                  \        |        /              root@node1
-                   \       |       /               ==========
-                    \      |      /                OS: Ubuntu 24.04.3 LTS x86_64
-      ---------------\-----+-----/---------------  CPU: AMD Ryzen 9 9950X (32) @ 5.752GHz
-                      \    |    /                  GPU 1: NVIDIA GeForce RTX 5090 32GB SUPRIM
-                       \   |   /                   GPU 2: NVIDIA GeForce RTX 4090 48GB MOD
-                        \  |  /                    Mobo: MSI MEG X870E GODLIKE
-                         \ | /                     Memory: 96GB DDR5 5600MHz
-                          \|/                      Disk: Crucial T710 2TB NVMe
-                          /|\
-                         / | \                     root@node2
-                        /  |  \                    ==========
-                       /   |   \                   OS: Ubuntu 24.04.3 LTS x86_64
-      ---------------/-----+-----\---------------  CPU: AMD Ryzen 9 9950X (32) @ 5.752GHz
-                    /      |      \                GPU 1: NVIDIA GeForce RTX 5090 32GB SUPRIM
-                   /       |       \               GPU 2: NVIDIA GeForce RTX 4090 48GB MOD
-                  /        |        \              Mobo: MSI MEG X870E GODLIKE
-                 /         |         \             Memory: 96GB DDR5 5600MHz
-                /          |          \            Disk: Crucial T710 2TB NVMe
-```
-
-
 
 
 <!-- ### 🧠 Deep Learning with ⚡ PyTorch
