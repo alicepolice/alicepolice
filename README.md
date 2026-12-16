@@ -1,12 +1,14 @@
+#### 🎮 关于我
+
+目前在研究独立游戏开发，想做一款 PS1 风格的低多边形 3D 恐怖游戏。平时也在自己的机器上折腾各种开源 AI 模型，试着用它们来做游戏里的模型、贴图、音效和像素素材。
+
+💬 微信：`xiaoneng1024` · 🎵 [网易云音乐](https://y.music.163.com/m/user?id=2061101920) · 🎬 [豆瓣](https://www.douban.com/people/234493346)
+
 #### 💻 我的设备
 
 - **node1、node2**（两台配置相同）：R9 9950X，RTX 5090 32GB + RTX 4090 48GB，96GB 内存，2TB 固态
 - **node3**：EPYC 7B13 64 核，CMP 50HX 10GB，128GB 内存，2TB 固态
 - **私人电脑**：i7-14700KF，RTX 3060 12GB + RTX 2060 12GB，96GB 内存，2TB 固态，另有一张 RTX 4080 SUPER 32GB 还没插上
-
-#### 🎮 关于我
-
-目前在研究独立游戏开发，想做一款 PS1 风格的低多边形 3D 恐怖游戏。平时也在自己的机器上折腾各种开源 AI 模型，试着用它们来做游戏里的模型、贴图、音效和像素素材。
 
 <!--START_SECTION:waka-->
 📊 **This Week I Spent My Time On** 
@@ -77,10 +79,3 @@ Vscode                   7 lines             ░░░░░░░░░░░�
 ### 🕸️ 3D Reconstruction with 🌐 Gaussian Splatting
 - 3D Segmentation
 - Sparse View Reconstruction -->
-
-####  📡 Contact & Links
-
-- 💬 WeChat：`xiaoneng1024`  
-- 🎵 [NetEase Cloud Music](https://y.music.163.com/m/user?id=2061101920)  
-- 🎬 [DouBan](https://www.douban.com/people/234493346)
-
