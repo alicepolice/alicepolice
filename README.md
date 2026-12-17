@@ -17,53 +17,54 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    59 hrs 25 mins      ████████████████░░░░░░░░░   62.80 % 
-Markdown                 19 hrs 59 mins      █████░░░░░░░░░░░░░░░░░░░░   21.13 % 
-Python                   8 hrs 54 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
-Bash                     2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
-JSON                     2 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+Other                    66 hrs 47 mins      ████████████████░░░░░░░░░   65.83 % 
+Markdown                 21 hrs 12 mins      █████░░░░░░░░░░░░░░░░░░░░   20.90 % 
+Python                   7 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.87 % 
+JSON                     2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.07 % 
+Bash                     1 hr 35 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
 
 🔥 Editors: 
-Edge                     57 hrs              ███████████████░░░░░░░░░░   60.24 % 
-Claude Code              31 hrs 38 mins      ████████░░░░░░░░░░░░░░░░░   33.44 % 
-VS Code                  5 hrs 53 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.23 % 
-Antigravity CLI          5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+Edge                     61 hrs 16 mins      ███████████████░░░░░░░░░░   60.39 % 
+Claude Code              29 hrs 45 mins      ███████░░░░░░░░░░░░░░░░░░   29.32 % 
+VS Code                  6 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.97 % 
+WindowsTerminalHost      4 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
+Antigravity CLI          19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
 
 🐱‍💻 Projects: 
-lab                      61 hrs 2 mins       ████████████████░░░░░░░░░   64.49 % 
-DEIM-MOD-v2              6 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.46 % 
-root                     4 hrs 25 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
-ai-chan-sheets           3 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
-seppia                   2 hrs 35 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
+lab                      68 hrs 31 mins      █████████████████░░░░░░░░   67.54 % 
+DEIM-MOD-v2              6 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 % 
+Unknown Project          4 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
+ai-chan-sheets           3 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
+root                     3 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
 
 💻 Operating System: 
-Windows                  57 hrs              ███████████████░░░░░░░░░░   60.24 % 
-Linux                    37 hrs 37 mins      ██████████░░░░░░░░░░░░░░░   39.76 % 
+Windows                  65 hrs 20 mins      ████████████████░░░░░░░░░   64.40 % 
+Linux                    36 hrs 7 mins       █████████░░░░░░░░░░░░░░░░   35.60 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 33 hrs 6 mins (34.98%)
+⏱ AI Coding Time: 31 hrs 23 mins (30.93%)
 
-✍️ 13,065 lines written by AI, 950 lines written by hand (93.22% AI-written)
+✍️ 7,827 lines written by AI, 421 lines written by hand (94.9% AI-written)
 
-🔤 24,132,715 Input Tokens, 6,211,348 Output Tokens
+🔤 22,791,603 Input Tokens, 4,999,239 Output Tokens
 
-💵 $536.71 Estimated AI Cost This Week
+💵 $477.09 Estimated AI Cost This Week
 
-🧠 175 AI Sessions, 877 AI Prompts
+🧠 155 AI Sessions, 795 AI Prompts
 
-Opus                     7,702 lines         ██████████████░░░░░░░░░░░   55.17 % 
-Fable                    6,258 lines         ███████████░░░░░░░░░░░░░░   44.83 % 
+Fable                    6,473 lines         ████████████████████░░░░░   81.55 % 
+Opus                     1,464 lines         █████░░░░░░░░░░░░░░░░░░░░   18.45 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.22% of written lines came from AI
-📝 Concise Prompter — average 493 characters per prompt
+🤖 AI-Driven — 94.9% of written lines came from AI
+📝 Concise Prompter — average 449 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 9.42% of changed lines were hand-edited
+🚀 High AI Trust — 6.65% of changed lines were hand-edited
 ```
 
 
