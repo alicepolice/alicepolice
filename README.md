@@ -17,43 +17,42 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    78 hrs 36 mins      ████████████████████████░   95.98 % 
-Bash                     1 hr 36 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
-Markdown                 1 hr 4 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
-Groff                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
-C++                      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+Other                    74 hrs 17 mins      ████████████████████████░   96.63 % 
+Bash                     2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
+Groff                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
+PowerShell               6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-Edge                     63 hrs 23 mins      ███████████████████░░░░░░   77.41 % 
-WindowsTerminalHost      17 hrs 24 mins      █████░░░░░░░░░░░░░░░░░░░░   21.26 % 
-Claude Code              29 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
-VS Code                  27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
-Antigravity CLI          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+Edge                     60 hrs 17 mins      ████████████████████░░░░░   78.41 % 
+WindowsTerminalHost      16 hrs 6 mins       █████░░░░░░░░░░░░░░░░░░░░   20.95 % 
+VS Code                  21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+Antigravity CLI          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 
 🐱‍💻 Projects: 
-Unknown Project          17 hrs 31 mins      █████░░░░░░░░░░░░░░░░░░░░   21.41 % 
-lab                      9 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
-1CatRT                   9 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
-kimodo                   5 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
-Mobiinfer-Android        5 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+Unknown Project          16 hrs 13 mins      █████░░░░░░░░░░░░░░░░░░░░   21.11 % 
+1CatRT                   9 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+lab                      9 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
+kimodo                   5 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
+ssh-remote+192.168.5.5   5 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
 
 💻 Operating System: 
-Windows                  80 hrs 54 mins      █████████████████████████   98.79 % 
-Linux                    59 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
+Windows                  76 hrs 29 mins      █████████████████████████   99.50 % 
+Linux                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 48 mins (0.98%)
+⏱ AI Coding Time: 18 mins (0.4%)
 
-✍️ 0 lines written by AI, 1 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 413,685 Input Tokens, 73,933 Output Tokens
+🔤 36,165 Input Tokens, 1,145 Output Tokens
 
-💵 $22.05 Estimated AI Cost This Week
+💵 $14.81 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 46 AI Prompts
+🧠 2 AI Sessions, 33 AI Prompts
 
 Opus                     1 lines             █████████████████████████   100.00 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -62,10 +61,10 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 25 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 20 characters per prompt
+🔁 Iterative Prompter — average 16 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
