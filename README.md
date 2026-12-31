@@ -17,33 +17,32 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    68 hrs              ████████████████████████░   96.01 % 
-Bash                     1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
-Markdown                 1 hr 8 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.62 % 
+Other                    69 hrs 26 mins      ████████████████████████░   96.56 % 
+Markdown                 1 hr 14 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+Bash                     1 hr 7 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.58 % 
 PowerShell               6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
 
 🔥 Editors: 
-Edge                     70 hrs 6 mins       █████████████████████████   98.97 % 
-VS Code                  35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
+Edge                     71 hrs 11 mins      █████████████████████████   98.99 % 
+VS Code                  35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
 Antigravity CLI          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
-WindowsTerminalHost      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-lab                      21 hrs 36 mins      ████████░░░░░░░░░░░░░░░░░   30.51 % 
-1CatRT                   8 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
-Refrain                  6 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.79 % 
-kimodo                   5 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
-NEO-Omni                 4 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
+lab                      21 hrs 36 mins      ████████░░░░░░░░░░░░░░░░░   30.05 % 
+vllm-omni                11 hrs 22 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.81 % 
+1CatRT                   8 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
+Refrain                  6 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
+kimodo                   5 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
 
 💻 Operating System: 
-Windows                  70 hrs 13 mins      █████████████████████████   99.12 % 
-Linux                    37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
+Windows                  71 hrs 17 mins      █████████████████████████   99.14 % 
+Linux                    37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 mins (0.49%)
+⏱ AI Coding Time: 20 mins (0.48%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
