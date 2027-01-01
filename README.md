@@ -17,50 +17,48 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    69 hrs 26 mins      ████████████████████████░   96.56 % 
-Markdown                 1 hr 14 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
-Bash                     1 hr 7 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.58 % 
-PowerShell               6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Other                    67 hrs 39 mins      ████████████████████████░   96.56 % 
+Markdown                 1 hr 25 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+Bash                     56 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+Python                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 🔥 Editors: 
-Edge                     71 hrs 11 mins      █████████████████████████   98.99 % 
-VS Code                  35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
-Antigravity CLI          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+Edge                     69 hrs 45 mins      █████████████████████████   99.55 % 
+VS Code                  18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
 
 🐱‍💻 Projects: 
-lab                      21 hrs 36 mins      ████████░░░░░░░░░░░░░░░░░   30.05 % 
-vllm-omni                11 hrs 22 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.81 % 
-1CatRT                   8 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
-Refrain                  6 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
-kimodo                   5 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+lab                      13 hrs 26 mins      █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
+vllm-omni                11 hrs 22 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.23 % 
+1CatRT                   7 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
+Inverx-Lab               6 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
+Refrain                  6 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
 
 💻 Operating System: 
-Windows                  71 hrs 17 mins      █████████████████████████   99.14 % 
-Linux                    37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+Windows                  69 hrs 45 mins      █████████████████████████   99.55 % 
+Linux                    18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 mins (0.48%)
+⏱ AI Coding Time: 2 mins (0.06%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 0 lines written by AI, 4 lines written by hand (0.0% AI-written)
 
-🔤 260,806 Input Tokens, 1,145 Output Tokens
+🔤 212,361 Input Tokens, 0 Output Tokens
 
-💵 $0.80 Estimated AI Cost This Week
+💵 $0.64 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 36 AI Prompts
+🧠 2 AI Sessions, 3 AI Prompts
 
 Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 39 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 244 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
